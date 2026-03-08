@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "Salesforce_Learning",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"xml.preferences.showSchemaDocumentationType": "none"
+	}
+}
